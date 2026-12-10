@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "xray_brittle_ice",
+  "version": "${version}",
+  "name": "高级透视：脆冰附属",
+  "description": "Advanced XRay 附属模组：查找范围内与蓝冰水平毗邻的纯水源/纯水流（可能生成脆冰的位置），提供“脆冰(水)”与“脆冰(蓝冰)”两个独立透视选项。",
+  "authors": [
+    "BrittleIceAddon"
+  ],
+  "license": "MIT",
+  "icon": "assets/xray_brittle_ice/textures/gui/brittle_ice.png",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "xray_brittle_ice.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "xray": ">=21.11.0"
+  }
+}

@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Minecraft run dir & third-party local libs
+run/
+**/libs/*.jar
+
+# OS & Secrets
+.DS_Store
+Thumbs.db
+.env
+*.env

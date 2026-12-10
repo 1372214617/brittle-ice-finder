@@ -1,0 +1,22 @@
+{
+  "key.category.brittle_ice_finder.category": "脆冰查找",
+  "brittle_ice_finder.key.toggle": "开关脆冰查找",
+  "brittle_ice_finder.key.open": "打开脆冰查找菜单",
+  "brittle_ice_finder.overlay": "脆冰查找已激活",
+  "brittle_ice_finder.gui.title": "脆冰查找（已锁定）",
+  "brittle_ice_finder.gui.color_title": "调整高亮颜色",
+  "brittle_ice_finder.gui.distance": "距离: %s",
+  "brittle_ice_finder.gui.close": "关闭",
+  "brittle_ice_finder.gui.save": "保存",
+  "brittle_ice_finder.gui.cancel": "取消",
+  "brittle_ice_finder.gui.enabled": "已启用",
+  "brittle_ice_finder.gui.disabled": "已禁用",
+  "brittle_ice_finder.gui.locked_hint": "仅限脆冰 · 不可增删",
+  "brittle_ice_finder.gui.edit_tip_1": "左键点击：启用 / 禁用",
+  "brittle_ice_finder.gui.edit_tip_2": "Shift + 左键：调整高亮颜色",
+  "brittle_ice_finder.gui.distance_tip": "警告：扫描半径越大，刷新时耗时越长。",
+  "brittle_ice_finder.color.red": "红: %s",
+  "brittle_ice_finder.color.green": "绿: %s",
+  "brittle_ice_finder.color.blue": "蓝: %s",
+  "brittle_ice_finder.color.alpha": "透明度: %s"
+}

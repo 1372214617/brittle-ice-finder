@@ -1,0 +1,22 @@
+{
+  "key.category.brittle_ice_finder.category": "Brittle Ice Finder",
+  "brittle_ice_finder.key.toggle": "Toggle Brittle Ice Finder",
+  "brittle_ice_finder.key.open": "Open Brittle Ice Menu",
+  "brittle_ice_finder.overlay": "Brittle Ice Active",
+  "brittle_ice_finder.gui.title": "Brittle Ice Finder (Locked)",
+  "brittle_ice_finder.gui.color_title": "Adjust Highlight Color",
+  "brittle_ice_finder.gui.distance": "Distance: %s",
+  "brittle_ice_finder.gui.close": "Close",
+  "brittle_ice_finder.gui.save": "Save",
+  "brittle_ice_finder.gui.cancel": "Cancel",
+  "brittle_ice_finder.gui.enabled": "Enabled",
+  "brittle_ice_finder.gui.disabled": "Disabled",
+  "brittle_ice_finder.gui.locked_hint": "Brittle Ice Only · Locked",
+  "brittle_ice_finder.gui.edit_tip_1": "Click: Enable / Disable",
+  "brittle_ice_finder.gui.edit_tip_2": "Shift + Click: Edit Color",
+  "brittle_ice_finder.gui.distance_tip": "Warning: Larger radius takes longer to refresh.",
+  "brittle_ice_finder.color.red": "Red: %s",
+  "brittle_ice_finder.color.green": "Green: %s",
+  "brittle_ice_finder.color.blue": "Blue: %s",
+  "brittle_ice_finder.color.alpha": "Alpha: %s"
+}

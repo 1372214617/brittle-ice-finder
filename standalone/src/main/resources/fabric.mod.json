@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "brittle_ice_finder",
+  "version": "${version}",
+  "name": "脆冰查找 (Brittle Ice Finder)",
+  "description": "独立运行的脆冰查找模组，仅用于查找范围内与蓝冰水平毗邻的纯水源或纯水流（脆冰(水) 与 脆冰(蓝冰)），锁定目标不可添加或修改其他方块。",
+  "authors": [
+    "BrittleIceFinder"
+  ],
+  "license": "MIT",
+  "icon": "assets/brittle_ice_finder/textures/gui/brittle_ice.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.brittleice.finder.BrittleIceFinderClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "brittle_ice_finder.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}
